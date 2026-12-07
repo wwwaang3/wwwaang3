@@ -17,5 +17,5 @@ I build on-premise AI agents, document OCR/RPA pipelines and production automati
 
 ## Find me
 
-- X: [@wwwaang3](https://x.com/wwwaang3)
+- X: [@wwwaaanng](https://x.com/wwwaaanng)
 - Email: wwwaang3@gmail.com
